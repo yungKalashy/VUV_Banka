@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transakcije>
+    <transakcija id="T001">
+        <datum>2026-05-24</datum>
+        <iznos>250.00</iznos>
+        <tip>Uplata</tip>
+        <racun>HR1210010051863000160</racun>
+        <opis>Uplata plaće</opis>
+    </transakcija>
+
+    <transakcija id="T002">
+        <datum>2026-05-25</datum>
+        <iznos>75.50</iznos>
+        <tip>Isplata</tip>
+        <racun>HR1210010051863000160</racun>
+        <opis>Podizanje gotovine</opis>
+    </transakcija>
+</transakcije>

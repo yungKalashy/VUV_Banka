@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<racuni>
+    <racun broj="HR1210010051863000160">
+        <klijentID>K001</klijentID>
+        <tip>Tekući</tip>
+        <stanje>1500.75</stanje>
+        <valuta>EUR</valuta>
+    </racun>
+
+    <racun broj="HR9823400091112233445">
+        <klijentID>K002</klijentID>
+        <tip>Štedni</tip>
+        <stanje>5200.00</stanje>
+        <valuta>EUR</valuta>
+    </racun>
+</racuni>

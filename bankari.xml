@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bankari>
+    <bankar id="B001">
+        <ime>Marko</ime>
+        <prezime>Novak</prezime>
+        <pozicija>Kreditni savjetnik</pozicija>
+        <telefon>012345678</telefon>
+        <email>marko.novak@banka.hr</email>
+    </bankar>
+
+    <bankar id="B002">
+        <ime>Petra</ime>
+        <prezime>Barišić</prezime>
+        <pozicija>Osobni bankar</pozicija>
+        <telefon>019876543</telefon>
+        <email>petra.barisic@banka.hr</email>
+    </bankar>
+</bankari>

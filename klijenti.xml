@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<klijenti>
+    <klijent id="K001">
+        <ime>Ivan</ime>
+        <prezime>Horvat</prezime>
+        <oib>12345678901</oib>
+        <adresa>Zagrebačka 15, Zagreb</adresa>
+        <telefon>0911234567</telefon>
+        <email>ivan.horvat@email.com</email>
+    </klijent>
+
+    <klijent id="K002">
+        <ime>Ana</ime>
+        <prezime>Kovač</prezime>
+        <oib>98765432109</oib>
+        <adresa>Splitska 8, Split</adresa>
+        <telefon>0987654321</telefon>
+        <email>ana.kovac@email.com</email>
+    </klijent>
+</klijenti>
